@@ -1,11 +1,11 @@
 {
   "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-  "version": "1.122.3",
+  "version": "1.123.1",
   "description": "PowerShell automation toolkit for configuring Windows Server hosts — Hyper-V virtualization hosts, failover cluster nodes, iSCSI storage clients, Active Directory members, and standalone servers. Ships as a standalone EXE with Sigstore cosign signatures and SLSA Level 3 build provenance, plus a PowerShell Gallery wrapper module exposing 201 structured CLI actions.",
   "homepage": "https://github.com/TheAbider/RackStack",
   "license": "MIT",
-  "url": "https://github.com/TheAbider/RackStack/releases/download/v1.122.3/RackStack.exe",
-  "hash": "9baa0053c5fb34934642bbfee5b72cd1851f4ae88ded75222f3322c0af9d5400",
+  "url": "https://github.com/TheAbider/RackStack/releases/download/v1.123.1/RackStack.exe",
+  "hash": "65559381cc4e7104cd48d13debc329523b06da3c7821f5f4a2ae767b0dfc4749",
   "bin": "RackStack.exe",
   "notes": [
     "RackStack requires Administrator privileges and auto-elevates when launched.",
