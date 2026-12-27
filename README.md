@@ -35,4 +35,4 @@ gh attestation verify $exe --owner TheAbider
 ## License
 
 The manifest is MIT. Licensing of the installed software is per its
-own LICENSE — RackStack is MIT.
+own LICENSE; RackStack is MIT.
