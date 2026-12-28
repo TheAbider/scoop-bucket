@@ -37,9 +37,11 @@ New versions land here with every release.
 
 ## What's in It
 
-| | Tool | What it does |
-|:---:|---|---|
-| <img src="https://raw.githubusercontent.com/TheAbider/RackStack/master/.github/assets/icon.png" alt="" width="40"> | [RackStack](https://github.com/TheAbider/RackStack) | Turns bare metal into production-ready Windows Servers: networking, Hyper-V, storage, clusters, and security from one menu. Needs administrator rights and asks for them itself. |
+<p align="center">
+  <a href="https://github.com/TheAbider/RackStack"><img src=".github/assets/rackstack.png" width="412" alt="RackStack takes a Windows server from bare metal to production, menu by menu."></a>
+</p>
+
+**[RackStack](https://github.com/TheAbider/RackStack)** turns bare metal into production-ready Windows Servers: networking, Hyper-V, storage, clusters, and security from one menu. It needs administrator rights and asks for them itself.
 
 ## Check What You Got
 
