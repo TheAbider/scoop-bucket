@@ -8,3 +8,5 @@ scoop install rackstack
 ```
 
 To update: `scoop update rackstack`
+
+MIT license.
